@@ -50,3 +50,5 @@ privacy guides
 
 
 ### [itch.io](https://docs.rsshub.app/routes/game#itch-io) (posts / dev. log) 
+
+- can't follow a whole creator. Might be better to watch this feeds site https://itch.io/my-feed or find other RSS avenue
