@@ -4,9 +4,9 @@
 ### [Docker Hub](https://docs.rsshub.app/routes/popular#docker-hub) (new image) 
 http://192.168.0.25:1200/dockerhub/build/diygod/rsshub/latest
 
-### [Fediverse](https://docs.rsshub.app/routes/popular#fediverse) (account) 
+### ❌ [Fediverse](https://docs.rsshub.app/routes/popular#fediverse) (account) 
 
-### [Telegram](https://docs.rsshub.app/routes/popular#telegram)
+### ❌ [Telegram](https://docs.rsshub.app/routes/popular#telegram)
 
 https://tgstat.com/ratings/channels
 
@@ -37,7 +37,7 @@ privacy guides
 ### [Threads](https://docs.rsshub.app/routes/popular#threads) (user) 
 
 
-### [TikTok](https://docs.rsshub.app/routes/social-media#tiktok) (user) 
+### ❌ [TikTok](https://docs.rsshub.app/routes/social-media#tiktok) (user) 
 - [broken](https://github.com/DIYgod/RSSHub/issues/14090)
 
 ### [X/Twitter](https://docs.rsshub.app/routes/social-media#x-twitter) (user) 
@@ -50,6 +50,6 @@ privacy guides
 
 - example `http://192.168.0.25:1200/youtube/user/@JFlaMusic`
 
-### [itch.io](https://docs.rsshub.app/routes/game#itch-io) (posts / dev. log) 
+### ❌ [itch.io](https://docs.rsshub.app/routes/game#itch-io) (posts / dev. log) 
 
 - can't follow a whole creator. Might be better to watch this feeds site https://itch.io/my-feed or find other RSS avenue
