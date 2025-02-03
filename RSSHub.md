@@ -75,7 +75,7 @@ charliewinsmore
 
 > can edit typescript file and see additional data to filter by. Like likes. Just need to `Exec=sleep 9999` then exec in install an editor, edit, then `npm start`
 
-```json
+```js
 [
   {
     bookmark_count: 0,
