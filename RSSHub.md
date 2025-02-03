@@ -6,6 +6,11 @@ http://192.168.0.25:1200/dockerhub/build/diygod/rsshub/latest
 
 ### [Fediverse](https://docs.rsshub.app/routes/popular#fediverse) (account) 
 
+### [Telegram](https://docs.rsshub.app/routes/popular#telegram)
+
+https://tgstat.com/ratings/channels
+
+https://stackoverflow.com/questions/38104560/telegram-api-create-new-application-error
 
 ### [Lemmy](https://docs.rsshub.app/routes/popular#lemmy) (community) 
 - use [stats](https://lemmy.ml/communities?listingType=All&sort=TopYear&page=1)
@@ -26,6 +31,8 @@ anime
 privacy guides
 3dprinting
 ```
+
+> TODO: expand the reddit-rss-top app to allow lemmy links too
 
 ### [Threads](https://docs.rsshub.app/routes/popular#threads) (user) 
 
