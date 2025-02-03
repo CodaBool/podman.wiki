@@ -41,6 +41,10 @@ privacy guides
 - [broken](https://github.com/DIYgod/RSSHub/issues/14090)
 
 ### [X/Twitter](https://docs.rsshub.app/routes/social-media#x-twitter) (user) 
+- can only grab media tweets
+  - https://rsshub.app/twitter/user/sushio_/readable=1&onlyMedia=1
+  - https://rsshub.app/twitter/user/sushio_/readable=1&authorNameBold=1&showAuthorInTitle=1&showAuthorAvatarInDesc=1&showEmojiForRetweetAndReply=0&onlyMedia=1
+
 
 
 ### [Twitch](https://docs.rsshub.app/routes/popular#twitch) (channel video) 
