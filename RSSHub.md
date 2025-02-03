@@ -48,6 +48,7 @@ privacy guides
 
 ### [YouTube](https://docs.rsshub.app/routes/popular#youtube) (channel) 
 
+- example `http://192.168.0.25:1200/youtube/user/@JFlaMusic`
 
 ### [itch.io](https://docs.rsshub.app/routes/game#itch-io) (posts / dev. log) 
 
