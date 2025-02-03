@@ -38,7 +38,7 @@ privacy guides
 
 
 ### [TikTok](https://docs.rsshub.app/routes/social-media#tiktok) (user) 
-
+- [broken](https://github.com/DIYgod/RSSHub/issues/14090)
 
 ### [X/Twitter](https://docs.rsshub.app/routes/social-media#x-twitter) (user) 
 
