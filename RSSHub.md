@@ -1,5 +1,8 @@
 ### [Bluesky](https://docs.rsshub.app/routes/popular#bluesky-bsky) (handle) 
-
+- art
+  - http://192.168.0.25:1200/bsky/profile/HANDLE_HERE/filter=posts_with_media
+- other
+  - http://192.168.0.25:1200/bsky/profile/HANDLE_HERE/filter=posts_and_author_threads
 
 ### [Docker Hub](https://docs.rsshub.app/routes/popular#docker-hub) (new image) 
 http://192.168.0.25:1200/dockerhub/build/diygod/rsshub/latest
