@@ -42,8 +42,37 @@ privacy guides
 
 ### [X/Twitter](https://docs.rsshub.app/routes/social-media#x-twitter) (user) 
 - can only grab media tweets
-  - https://rsshub.app/twitter/user/sushio_/readable=1&onlyMedia=1
-  - https://rsshub.app/twitter/user/sushio_/readable=1&authorNameBold=1&showAuthorInTitle=1&showAuthorAvatarInDesc=1&showEmojiForRetweetAndReply=0&onlyMedia=1
+  - https://rsshub.app/twitter/user/sushio_/readable=1&onlyMedia=1&excludeReplies=1&includeRts=0
+
+```
+Gaxix
+kunoichi3024
+Dei_Septentrion
+1TZAH
+beetlemoses
+csmgllz
+derrickchewart
+PaulC04
+rezaafsharr
+pdaguilar_
+B378Unit
+24Kenva
+dolorsilentium
+MarcelDeneuve
+samdoesarts
+ttguweiz
+Alariko_
+FabianWillisArt
+DWDSGN
+_gabrielpicolo
+
+Lancer_RPG
+ConcernedApe
+iced_coffee_dev
+ContraPoints
+charliewinsmore
+```
+
 
 
 
