@@ -9,10 +9,6 @@ http://192.168.0.25:1200/dockerhub/build/diygod/rsshub/latest
 
 ### [Lemmy](https://docs.rsshub.app/routes/popular#lemmy) (community) 
 
-
-### [Telegram](https://docs.rsshub.app/routes/popular#telegram) (channel) 
-
-
 ### [Threads](https://docs.rsshub.app/routes/popular#threads) (user) 
 
 
