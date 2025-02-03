@@ -44,7 +44,7 @@ privacy guides
 
 
 ### [Twitch](https://docs.rsshub.app/routes/popular#twitch) (channel video) 
-
+- example `http://192.168.0.25:1200/twitch/video/39daph/archive`
 
 ### [YouTube](https://docs.rsshub.app/routes/popular#youtube) (channel) 
 
