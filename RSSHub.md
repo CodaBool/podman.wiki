@@ -9,6 +9,24 @@ http://192.168.0.25:1200/dockerhub/build/diygod/rsshub/latest
 
 ### [Lemmy](https://docs.rsshub.app/routes/popular#lemmy) (community) 
 - use [stats](https://lemmy.ml/communities?listingType=All&sort=TopYear&page=1)
+
+```
+linux
+selfhosted
+technology (lemmy.world)
+no stupid questions
+you should know 
+games
+privacy
+open source
+fediverse
+android
+videos
+anime
+privacy guides
+3dprinting
+```
+
 ### [Threads](https://docs.rsshub.app/routes/popular#threads) (user) 
 
 
